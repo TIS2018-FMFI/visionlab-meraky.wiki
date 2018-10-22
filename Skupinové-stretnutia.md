@@ -1,0 +1,2 @@
+* **Zápisnice zo stretnutí** 
+*  
