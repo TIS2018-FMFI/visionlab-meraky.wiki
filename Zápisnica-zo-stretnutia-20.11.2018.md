@@ -18,7 +18,7 @@
 * Rozdelenie úloh
 1. Boris - vstupný, výstupný súbor (formáty, funkcie, ktoré ich budú čitať), GUI (OpenCV alebo MFC?)
 2. Michal - návrh - časť Špecifikácia vonkajších interfejsov, aplikácie a súbory s ktorými systém pracuje, nastavenie kamery -jas, kontrast..
-3. Tamás - postupné dokončenie programu na odčítavanie hodnôt
+3. Tamás - postupné dokončenie programu na odčítavanie hodnôt, vypísať použité technológie z OpenCV (aspoň čiastočne, niektoré, ktoré sme si istí, že použijeme)
 4. František - doplnenie návrhu o component diagram
 * Vytvoriť issue ku každej úlohe
 
