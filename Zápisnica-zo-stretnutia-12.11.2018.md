@@ -1,4 +1,4 @@
-# Prvé skupinové stretnutie 22.10.2018
+# Prvé skupinové stretnutie 12.11.2018
 ## Zoznam prítomných: 
 * Boris Silný
 * Michal Zrubec
