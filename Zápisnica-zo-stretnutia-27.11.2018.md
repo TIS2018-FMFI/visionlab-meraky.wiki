@@ -17,7 +17,7 @@
 * Obhliadnutie sa za uplynulým týždňom.
 * Úlohy na ďalší týždeň: dokončiť návrhový dokument
 * Rozdelenie úloh
-1. Boris - vstupný, výstupný súbor (formáty, funkcie, ktoré ich budú čitať), GUI (OpenCV alebo MFC?)
+1. Boris - vstupný, výstupný súbor (formáty, funkcie, ktoré ich budú čitať)
 2. Michal - návrh - časť Špecifikácia vonkajších interfejsov, aplikácie a súbory s ktorými systém pracuje, nastavenie kamery -jas, kontrast.. plus stavový diagram
 3. Tamás - postupné dokončenie programu na odčítavanie hodnôt, vypísať použité technológie z OpenCV (aspoň čiastočne, niektoré, ktoré sme si istí, že použijeme), doplnenie návrhu o algoritmy a ich popis
 4. František - doplnenie GUI v návrhu podľa KP s popisom jednotlivých častí
