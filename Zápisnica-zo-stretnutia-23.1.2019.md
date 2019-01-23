@@ -9,5 +9,6 @@
 
 * Dokončiť a doplniť GUI o posledné funkcionality (úvodné okno - výber konfiguračného súboru alebo štart bez konfigurácie)
 * Prepojenie GUI s configuračnou classou
+* Prepojenie spracovania obrazu s ostatným systémom
 * Odčítanie hodnôt z vyrezaných obrázkov
-* 
+
