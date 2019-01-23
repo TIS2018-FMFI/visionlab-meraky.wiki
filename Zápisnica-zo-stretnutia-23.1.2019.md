@@ -1,8 +1,8 @@
 # Stretnutie 23.1.2019
 
 ## Informácie zo stretnutia:
-* GUI a OpenCV okno oddelené
-* 
+* GUI a OpenCV okno oddelené, ak to do stredajšej polnoci Feri nevyrieši
+* Pondelok ďalšie stretnutie
 
 
 ## Plán na nasledujúce dni:
